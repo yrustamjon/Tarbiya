@@ -1,0 +1,2 @@
+# Tarbiya
+farobiy uchun
